@@ -33,7 +33,7 @@ Building AI & web products from Balaghat, Madhya Pradesh, India 🇮🇳
 | Project | What it is |
 | ------- | ---------- |
 | 🤖 **NARAD AI** | My own AI assistant — FastAPI + Ollama, sales-trained |
-| 🐟 **FishMap India** | Fish species explorer with maps & photos |
+| 🐟 [**FishMap India**](https://github.com/ranjeetbagde/fishmap-explorer) | Fish species explorer with maps & photos |
 | 🏠 **TenatBuddy** | Rental & property management app |
 | 🏫 **Bagde School Manager** | School ERP — fees, attendance, results |
 | 🔐 **ZeroSypher** | Private messaging app |
