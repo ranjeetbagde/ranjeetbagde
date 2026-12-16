@@ -9,7 +9,7 @@ Building AI & web products from Balaghat, Madhya Pradesh, India 🇮🇳
 ## 🚀 What I Do
 
 - 🌐 **Full-Stack Web Development** — Laravel, React / Next.js, Python
-- 🤖 **AI Products** — NARAD AI, my own AI assistant platform
+- 🤖 **AI Products** — AI assistants & automation
 - 🏫 **Management Systems** — School ERP, rental & property management
 - 📱 **Apps** — Private messaging, maps & more
 
@@ -32,8 +32,8 @@ Building AI & web products from Balaghat, Madhya Pradesh, India 🇮🇳
 
 | Project | What it is |
 | ------- | ---------- |
-| 🤖 **NARAD AI** | My own AI assistant — FastAPI + Ollama, sales-trained |
-| 🐟 [**FishMap India**](https://github.com/ranjeetbagde/fishmap-explorer) | Fish species explorer with maps & photos |
+| 🛠️ [**BagdeTask**](https://github.com/ranjeetbagde/bagdetask) | Free Windows PC/File/Net Doctor — Rust + Tauri |
+| 🐟 [**FishMap India**](https://github.com/ranjeetbagde/fishmap-india) | Fish species explorer with maps & photos |
 | 🏠 **TenatBuddy** | Rental & property management app |
 | 🏫 **Bagde School Manager** | School ERP — fees, attendance, results |
 | 🔐 **ZeroSypher** | Private messaging app |
@@ -53,6 +53,7 @@ Building AI & web products from Balaghat, Madhya Pradesh, India 🇮🇳
 - 🌐 Website: [bagdeenterprises.in](https://bagdeenterprises.in)
 - 📧 Email: ranjeet@bagdeenterprises.in
 - 🏢 Company: [BlockGenius Technology](https://blockgenius.bagdeenterprises.in)
+- 🐦 X: https://x.com/iamranjeetbagde
 
 ---
 
